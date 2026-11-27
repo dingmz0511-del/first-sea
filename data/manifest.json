@@ -1,0 +1,404 @@
+{
+  "batch": "backrooms-monster-batch",
+  "generated_at": "2026-11-28T03:40:00+11:00",
+  "tripo_account": "marisamcdermotthlaao@outlook.com",
+  "units": "meters",
+  "up_axis": "Y",
+  "assets": [
+    {
+      "id": "listener",
+      "display_name": "窃听者",
+      "nights": [
+        "night2",
+        "night6"
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "52a8e4cc-f5b0-4a25-8526-032b2bd4b5e5",
+        "model_operator": null,
+        "rig_project": "52a8e4cc-f5b0-4a25-8526-032b2bd4b5e5",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/listener/release/listener-textured-rigged-animated.glb",
+        "release_bytes": 1470032,
+        "release_sha256": "a701b1263c958f45d350f3538caba6b2a653211160290158a547529843039003",
+        "raw_glb": null,
+        "qa": "art_output/listener/qa.md",
+        "previews": "art_output/listener/previews/"
+      },
+      "stats": {
+        "triangles": 8908,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.3659,
+          0.979,
+          0.1743
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once_hold",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once_hold",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 2.05,
+      "uniform_scale": 2.094
+    },
+    {
+      "id": "distorted_doll",
+      "display_name": "异常木偶",
+      "nights": [
+        "night1",
+        "night5"
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "76502be6-f884-4497-a0e8-d319b6dc9215",
+        "model_operator": "9af90c44-e167-4f81-94bd-728cbabbf787",
+        "rig_project": "76502be6-f884-4497-a0e8-d319b6dc9215",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/distorted_doll/release/distorted_doll-textured-rigged-animated.glb",
+        "release_bytes": 1899084,
+        "release_sha256": "ce1e00543857cbf48d3652571ec297b0c1c914e680c696e2f77dfde6966e95d5",
+        "raw_glb": "art_output/distorted_doll/raw/distorted_doll_raw.glb",
+        "qa": "art_output/distorted_doll/qa.md",
+        "previews": "art_output/distorted_doll/previews/"
+      },
+      "stats": {
+        "triangles": 6437,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.3809,
+          0.998,
+          0.2129
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once_hold",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once_hold",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 1.65,
+      "uniform_scale": 1.6533
+    },
+    {
+      "id": "smiler",
+      "display_name": "暗笑者",
+      "nights": [
+        "night3",
+        "night7"
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "3af45c6c-2760-41d1-87e0-c13af721ff32",
+        "model_operator": "51bd4567-27aa-43e8-be40-82803a94f089",
+        "rig_project": "3af45c6c-2760-41d1-87e0-c13af721ff32",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/smiler/release/smiler-textured-rigged-animated.glb",
+        "release_bytes": 1253488,
+        "release_sha256": "2ca93ca4b1d754cd9709105975f1c470d09f98762e206f17933c129f6fa8af82",
+        "raw_glb": "art_output/smiler/raw/smiler_raw.glb",
+        "qa": "art_output/smiler/qa.md",
+        "previews": "art_output/smiler/previews/"
+      },
+      "stats": {
+        "triangles": 5322,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.3613,
+          0.998,
+          0.1543
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once_hold",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once_hold",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 2.15,
+      "uniform_scale": 2.1543
+    },
+    {
+      "id": "pool_lurker",
+      "display_name": "水下潜伏者",
+      "nights": [
+        "night4"
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "6eec5b92-103f-419c-b26b-ac473e30555d",
+        "model_operator": "5bff67e1-fb01-4ec4-8a82-880444f174c1",
+        "rig_project": "6eec5b92-103f-419c-b26b-ac473e30555d",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/pool_lurker/release/pool_lurker-textured-rigged-animated.glb",
+        "release_bytes": 1819484,
+        "release_sha256": "7576b169775da8d5f56c81080f7bc2afb70adb105b8df9118d21aa71f5350433",
+        "raw_glb": "art_output/pool_lurker/raw/pool_lurker_raw.glb",
+        "qa": "art_output/pool_lurker/qa.md",
+        "previews": "art_output/pool_lurker/previews/"
+      },
+      "stats": {
+        "triangles": 7080,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.6738,
+          0.998,
+          0.6191
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once_hold",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once_hold",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 1.7,
+      "uniform_scale": 1.7034
+    },
+    {
+      "id": "anomaly_boss",
+      "display_name": "错误聚合体",
+      "nights": [
+        "night7"
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "6c582b4b-2f13-448a-9857-ff2926850687",
+        "model_operator": "0147bf0d-93a9-4e4d-a67c-4c426285e885",
+        "rig_project": "6c582b4b-2f13-448a-9857-ff2926850687",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/anomaly_boss/release/anomaly_boss-textured-rigged-animated.glb",
+        "release_bytes": 2872440,
+        "release_sha256": "495cc7b32b67ea69cc2e9fb01822029bdd369589e421e4cf978e75120c325cf9",
+        "raw_glb": "art_output/anomaly_boss/raw/anomaly_boss_raw.glb",
+        "qa": "art_output/anomaly_boss/qa.md",
+        "previews": "art_output/anomaly_boss/previews/"
+      },
+      "stats": {
+        "triangles": 14772,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.5957,
+          0.998,
+          0.252
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once_hold",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once_hold",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 2.8,
+      "uniform_scale": 2.8056
+    }
+  ],
+  "unproduced": [
+    {
+      "id": "distorted_doll",
+      "status": "reference_ready",
+      "blocked_by": "model_credits"
+    },
+    {
+      "id": "smiler",
+      "status": "reference_ready",
+      "blocked_by": "model_credits"
+    },
+    {
+      "id": "pool_lurker",
+      "status": "reference_ready",
+      "blocked_by": "model_credits"
+    },
+    {
+      "id": "anomaly_boss",
+      "status": "reference_ready",
+      "blocked_by": "model_credits"
+    }
+  ],
+  "quota_snapshot": {
+    "model_pool": {
+      "total": 2,
+      "used": 2,
+      "remaining": 0
+    },
+    "image_free": "~990 remaining"
+  },
+  "round": 3,
+  "updated_at": "2026-11-28T04:28:17+1100"
+}

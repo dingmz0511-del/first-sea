@@ -1,0 +1,524 @@
+{
+  "schema": "backrooms-monster-batch/1.1",
+  "generated": "2026-11-28",
+  "note": "monster_jobs.json was missing from the delivered package; reconstructed from monster_prompts.md (human-readable) without altering any prompt text. references/ images are AI concept fallbacks generated locally because the package shipped without references/.",
+  "target_output": {
+    "engine": "glb2",
+    "units": "meter",
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "pivot": "feet_center",
+    "texture_size": 1024,
+    "mesh_pipeline": "Smart Mesh (game topology)",
+    "skeleton_preset": "Mixamo Humanoid",
+    "motion_source": "Text to Motion / Motion Library preset",
+    "in_place": true,
+    "root_drift_budget_m": 0.02
+  },
+  "clip_contract": [
+    {
+      "clip": "idle",
+      "state": "STATIC",
+      "play": "loop",
+      "priority": "P0"
+    },
+    {
+      "clip": "walk",
+      "state": "PATROL/RETURN",
+      "play": "loop",
+      "priority": "P0"
+    },
+    {
+      "clip": "alert",
+      "state": "TELEGRAPH",
+      "play": "once_hold",
+      "priority": "P0"
+    },
+    {
+      "clip": "run",
+      "state": "CHASE",
+      "play": "loop",
+      "priority": "P0"
+    },
+    {
+      "clip": "investigate",
+      "state": "INVESTIGATE",
+      "play": "loop",
+      "priority": "P1"
+    },
+    {
+      "clip": "search",
+      "state": "SEARCH",
+      "play": "loop",
+      "priority": "P1"
+    },
+    {
+      "clip": "capture",
+      "state": "caught",
+      "play": "once_hold",
+      "priority": "P1"
+    }
+  ],
+  "jobs": [
+    {
+      "asset_id": "listener",
+      "display_name": "窃听者",
+      "order": 1,
+      "nights": [
+        2,
+        6
+      ],
+      "reference_files": {
+        "front": "references/listener/front.png",
+        "left": "references/listener/left.png",
+        "back": "references/listener/back.png",
+        "turnaround": "references/listener/turnaround.png"
+      },
+      "spec": {
+        "height_m": 2.05,
+        "triangle_limit": 8000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Verify which side the larger ear belongs to; do not mirror an asymmetric character.",
+        "Left reference may disagree with front on ear side."
+      ],
+      "model_prompt": "Blind ash-gray humanoid with an enormous asymmetrical ear pair, one distinctly larger than the other, sealed eye area, sunken chest, long arms and narrow hips. Preserve the reference ear asymmetry and the two-arm two-leg silhouette. Matte weathered skin, non-gory, clean riggable humanoid mesh, neutral A-pose.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            3,
+            5
+          ],
+          "prompt": "Stand with knees soft, hunched shoulders and tiny irregular head tilts, as if listening in silence. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            1.2,
+            2.0
+          ],
+          "prompt": "Slow cautious alternating steps, head angled toward sounds, elbows relaxed and arms hanging. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "alert": {
+          "priority": "P0",
+          "play": "once_hold",
+          "target_seconds": [
+            0.5,
+            1.0
+          ],
+          "prompt": "Freeze abruptly, snap head toward a sound, tilt the large ear toward it, then hold. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            0.6,
+            1.0
+          ],
+          "prompt": "Fast urgent long-stride pursuit, shoulders hunched, head forward and controlled arm swing. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "investigate": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            1.5,
+            3.0
+          ],
+          "prompt": "Take short cautious alternating steps with head tilted toward a floor-level sound. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "search": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            2.0,
+            4.0
+          ],
+          "prompt": "Stand and scan with small head turns and pauses, one ear angled toward the floor; return to start. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "capture": {
+          "priority": "P1",
+          "play": "once_hold",
+          "target_seconds": [
+            0.8,
+            1.5
+          ],
+          "prompt": "Bend knees and waist quickly, reach both hands down toward a floor-level robot, hold the final pose. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        }
+      }
+    },
+    {
+      "asset_id": "distorted_doll",
+      "display_name": "异常木偶",
+      "order": 2,
+      "nights": [
+        3,
+        6
+      ],
+      "reference_files": {
+        "front": "references/distorted_doll/front.png",
+        "left": "references/distorted_doll/left.png",
+        "back": "references/distorted_doll/back.png",
+        "turnaround": "references/distorted_doll/turnaround.png"
+      },
+      "spec": {
+        "height_m": 1.65,
+        "triangle_limit": 7000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Wooden ball joints must stay readable after rigging; skirt must not fuse with legs.",
+        "Hard parts must not deform like rubber."
+      ],
+      "model_prompt": "Life-sized abandoned wooden marionette, upright and facing front. Head of cracked ivory porcelain painted with a thin doll face: two narrow painted dark eyes and a small painted closed mouth, one hairline crack across the face. Exposed polished brown wooden ball joints at shoulders, elbows, wrists, hips, knees and ankles, with clear dark gaps between the separate limb segments. Worn honey-brown varnish with rubbed-off pale patches, torn muted rose and beige vintage fabric dress, carved wooden hands with fingers, rounded wooden shoes. Neutral front-facing A-pose, head slightly tilted, arms held away from the torso, exactly two arms and two legs, no strings, non-gory textured game mesh.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            3,
+            5
+          ],
+          "prompt": "Rigid standing puppet idle, tiny intermittent shoulder and neck ticks, feet planted. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            1.2,
+            2.0
+          ],
+          "prompt": "Stiff short alternating steps with distinct hinge-like knee and elbow movements, restrained arm swing. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "alert": {
+          "priority": "P0",
+          "play": "once_hold",
+          "target_seconds": [
+            0.5,
+            1.0
+          ],
+          "prompt": "Snap head sideways and freeze, shoulders jerk once, hold the uncanny pose. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            0.6,
+            1.0
+          ],
+          "prompt": "Quick jerky puppet sprint with short alternating strides, rigid torso, controlled limb snapping. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "investigate": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            1.5,
+            3.0
+          ],
+          "prompt": "Take stiff small steps and hinge torso forward to examine the floor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "search": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            2.0,
+            4.0
+          ],
+          "prompt": "Rotate head and upper torso in small abrupt increments, pause, return to initial pose. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "capture": {
+          "priority": "P1",
+          "play": "once_hold",
+          "target_seconds": [
+            0.8,
+            1.5
+          ],
+          "prompt": "Quickly hinge hips and knees, reach both wooden hands down, then hold the grasp pose. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        }
+      },
+      "model_prompt_old": "Life-sized abandoned wooden marionette with cracked blank ivory porcelain head, exposed spherical wooden joints, worn brown varnish, torn muted rose and beige vintage fabric, rounded wooden shoes. Preserve separated limbs and joint shapes, no strings, two arms and two legs, rigid toy silhouette, neutral A-pose, non-gory textured game mesh."
+    },
+    {
+      "asset_id": "smiler",
+      "display_name": "暗笑者",
+      "order": 3,
+      "nights": [
+        4
+      ],
+      "reference_files": {
+        "front": "references/smiler/front.png",
+        "left": "references/smiler/left.png",
+        "back": "references/smiler/back.png",
+        "turnaround": "references/smiler/turnaround.png"
+      },
+      "spec": {
+        "height_m": 2.15,
+        "triangle_limit": 6000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Keep the black silhouette readable; eyes and grin must be separable material regions.",
+        "No smoke, particle or transparent meshes."
+      ],
+      "model_prompt": "Tall narrow charcoal-black shadow humanoid, smooth matte surface, thin waist, long neck, two luminous white round eyes and broad curved pale grin, visible thin limbs. No smoke, particles, transparency or floating pieces. Keep eyes and grin as separable material regions where feasible. Two arms and legs, neutral A-pose, clean riggable mesh.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            3,
+            5
+          ],
+          "prompt": "Stand unnaturally still with a faint slow upper-body sway, arms relaxed and feet planted. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            1.2,
+            2.0
+          ],
+          "prompt": "Smooth stealthy alternating walk, upright narrow torso, long deliberate steps and minimal arm swing. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "alert": {
+          "priority": "P0",
+          "play": "once_hold",
+          "target_seconds": [
+            0.5,
+            1.0
+          ],
+          "prompt": "Freeze immediately, lean head forward slightly and hold a fixed stare. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            0.6,
+            1.0
+          ],
+          "prompt": "Fast silent pursuit sprint, forward-leaning torso, smooth long alternating strides. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "investigate": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            1.5,
+            3.0
+          ],
+          "prompt": "Slow stalking steps, head slightly lowered as if inspecting a tiny object on the floor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "search": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            2.0,
+            4.0
+          ],
+          "prompt": "Slow controlled head and upper torso scan left and right, returning to the start. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "capture": {
+          "priority": "P1",
+          "play": "once_hold",
+          "target_seconds": [
+            0.8,
+            1.5
+          ],
+          "prompt": "Sudden forward bend and knee flex, both arms reach toward the floor and hold. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        }
+      }
+    },
+    {
+      "asset_id": "pool_lurker",
+      "display_name": "水下潜伏者",
+      "order": 4,
+      "nights": [
+        5
+      ],
+      "reference_files": {
+        "front": "references/pool_lurker/front.png",
+        "left": "references/pool_lurker/left.png",
+        "back": "references/pool_lurker/back.png",
+        "turnaround": "references/pool_lurker/turnaround.png"
+      },
+      "spec": {
+        "height_m": 1.7,
+        "triangle_limit": 8000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Reference pose is deeply crouched, not A/T pose; verify humanoid auto-rig detection first.",
+        "Keep exactly two arms and two legs; never bind a quadruped skeleton."
+      ],
+      "model_prompt": "Amphibian humanoid standing upright in a predatory ready stance, knees slightly bent and legs clearly apart, arms hanging away from the torso. Broad bony shoulder mass, narrow waist, pale blue-gray damp skin with mottled teal patches and a wet sheen. Elongated broad head with a wide flat mouth and small recessed pale eyes, three ribbed gill slits on each side of the thick neck, long webbed fingers and webbed toes. Visible spine ridge. No tail, exactly two arms and two legs, neutral riggable front-facing stance, non-gory, no water or scenery, game-ready textured mesh.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            3,
+            5
+          ],
+          "prompt": "Low bipedal crouch, slow breathing, subtle head motion, planted feet and relaxed webbed hands. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            1.2,
+            2.0
+          ],
+          "prompt": "Low bipedal stalking walk with bent knees, wide short alternating steps and hands held clear of the floor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "alert": {
+          "priority": "P0",
+          "play": "once_hold",
+          "target_seconds": [
+            0.5,
+            1.0
+          ],
+          "prompt": "Lift the head sharply as if sensing ripples, tense shoulders and hold the crouch. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            0.6,
+            1.0
+          ],
+          "prompt": "Fast low bipedal pursuit with strong forward lean, bent knees and quick alternating strides; no hand contact with floor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "investigate": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            1.5,
+            3.0
+          ],
+          "prompt": "Creep forward in a low crouch using short alternating steps, tilt head toward the floor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "search": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            2.0,
+            4.0
+          ],
+          "prompt": "Maintain a low crouch, slowly scan head and shoulders side to side, return to start. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "capture": {
+          "priority": "P1",
+          "play": "once_hold",
+          "target_seconds": [
+            0.8,
+            1.5
+          ],
+          "prompt": "From crouch, extend both hands downward and forward toward a floor-level robot, then hold. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        }
+      },
+      "model_prompt_old": "Crouched amphibian humanoid with broad muscular shoulders, pale blue-gray damp skin, elongated rounded head, small recessed eyes, neck gill ridges, webbed hands and feet, bent legs and no tail. Distinct low wide silhouette. Keep exactly two arms and two legs, humanoid riggable mesh; non-gory, no water or scenery."
+    },
+    {
+      "asset_id": "anomaly_boss",
+      "display_name": "错误聚合体",
+      "order": 5,
+      "nights": [
+        7
+      ],
+      "reference_files": {
+        "front": "references/anomaly_boss/front.png",
+        "left": "references/anomaly_boss/left.png",
+        "back": "references/anomaly_boss/back.png",
+        "turnaround": "references/anomaly_boss/turnaround.png"
+      },
+      "spec": {
+        "height_m": 2.8,
+        "triangle_limit": 15000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Back-mounted mannequin fragments and cables are rigid decoration; must not become extra animated bones.",
+        "Reduce thin cable geometry; keep silhouette."
+      ],
+      "model_prompt": "Massive asymmetric humanoid construct, front-facing. Left arm and shoulder clearly oversized and built from thick broken ivory mannequin shell plates; right arm thinner, made of mismatched smaller shell fragments held by rusted iron bands. Torso of cracked ivory mannequin shells intergrown with torn strips of aged yellow floral wallpaper, seams misaligned and plates jutting at different depths. Rusted orange-brown circular mechanical joint rings at shoulders, elbows, knees and hips, some rings offset. Thick matte black cables across the chest and coiled around one thigh. Narrow cracked mannequin skull head with a rusted collar ring, small blank porcelain face fragment embedded off-center in the chest. Mismatched heavy legs, broad slab feet. Exactly two arms and two legs, neutral riggable A-pose stance, no floating detached parts, non-gory, game-ready textured mesh.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            3,
+            5
+          ],
+          "prompt": "Heavy planted idle with uneven shoulder shifts and subtle mechanical torso motion; keep back attachments rigid. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            1.2,
+            2.0
+          ],
+          "prompt": "Heavy alternating stomping walk, broad stable stance, asymmetrical shoulder rhythm, arms clear of body. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "alert": {
+          "priority": "P0",
+          "play": "once_hold",
+          "target_seconds": [
+            0.5,
+            1.0
+          ],
+          "prompt": "Straighten torso abruptly, raise both primary arms slightly, hold a threatening stable stance. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "target_seconds": [
+            0.6,
+            1.0
+          ],
+          "prompt": "Powerful heavy forward-leaning charge with alternating steps, no jump, arms clear of armor. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "investigate": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            1.5,
+            3.0
+          ],
+          "prompt": "Take slow heavy steps while bending torso to inspect a small floor-level object. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "search": {
+          "priority": "P1",
+          "play": "loop",
+          "target_seconds": [
+            2.0,
+            4.0
+          ],
+          "prompt": "Slowly scan with head and torso, shift weight, return to start without turning the root. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "capture": {
+          "priority": "P1",
+          "play": "once_hold",
+          "target_seconds": [
+            0.8,
+            1.5
+          ],
+          "prompt": "Bend knees and waist, reach both primary hands down to grab a floor-level robot, hold the final pose. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. One-shot, hold final pose."
+        }
+      },
+      "model_prompt_old": "Massive asymmetrical humanoid construct made of broken ivory mannequin shells, aged yellow wallpaper fragments, rusty mechanical joints and thick black cables. Broad heavy torso, two primary arms and two legs, rigid mannequin fragments anchored to the back, no additional animated limbs or floating parts. Neutral riggable stance, non-gory, strong silhouette, game-ready textured mesh."
+    }
+  ]
+}
