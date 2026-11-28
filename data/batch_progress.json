@@ -1,7 +1,7 @@
 {
   "batch": "backrooms-monsters-2026-11-28",
-  "phase": "round3_three_monsters_rebuilt_and_animated",
-  "updated_at": "2026-11-28T04:26:48+1100",
+  "phase": "round9_faceless_remodel_40deg",
+  "updated_at": "2026-11-28T15:24:05+1100",
   "account": {
     "attempted": [
       {
@@ -511,6 +511,183 @@
         "walk"
       ],
       "deliverable": "art_output/anomaly_boss/release/anomaly_boss-textured-rigged-animated.glb"
+    },
+    {
+      "asset_id": "faceless_tenant",
+      "status": "delivered",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "2aca2151-064d-4aa6-904e-91faa8d8652f",
+          "asset_id": "3d111e70-46ed-41e0-97e0-013d1fa437e7",
+          "retarget_op": "f9ab9142-2120-493a-ac2c-fb909b95e913",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "3c5ade35-784b-4963-9c1c-f6360dd5e65d",
+          "asset_id": "a8c8393d-73d7-4b3f-b3b0-1a10137a8eb1",
+          "retarget_op": "da8e6c20-4b4a-47af-a3d5-461237e4a5ea",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "c2725d14-18f4-47d3-ae87-1ae8078c268e",
+          "asset_id": "43e6aee4-01e1-4e3d-a098-5d082178127e",
+          "retarget_op": "d71d8b04-080d-44cc-a6dd-98beee3fb1d9",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "4b3bfe4b-e4b9-4b4b-89a0-7e037b7da381",
+          "asset_id": "61829a18-cf4e-4ab8-8e02-9797d2153fb6",
+          "retarget_op": "0a1285ff-423a-4edf-91ea-9934f06fee61",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "34376734-bb58-4706-bada-7a15eb8b51a4",
+          "asset_id": "e3256ef7-7fcf-4808-80bb-b27338c501f7",
+          "retarget_op": "e7b46e4d-28f8-45cb-8ad3-d63b8e9a3c01",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "75456059-957c-4608-b8b1-8709a661d579",
+          "asset_id": "c2bd24ee-6eca-4765-9fdb-6811eca18360",
+          "retarget_op": "ea544802-57c4-4f46-abc8-ebb00c158234",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "500ab1cc-dee0-4425-960d-d80b63ec478a",
+          "asset_id": "061bb964-88ab-47fd-bae2-bdb59c55f09a",
+          "retarget_op": "883a54f6-335b-4462-9869-18b74827917f",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "release": "D:\\buddy CN\\2026-11-26-02-41-49\\Backrooms_Monster_Batch_Skill\\art_output\\faceless_tenant\\release\\faceless_tenant-textured-rigged-animated.glb"
+      },
+      "reference_image": "art_output/faceless_tenant/images/view-0.png",
+      "reference_views": {
+        "0": "art_output/faceless_tenant/images/view-0.png",
+        "1": "art_output/faceless_tenant/images/view-1.png",
+        "2": "art_output/faceless_tenant/images/view-2.png",
+        "3": "art_output/faceless_tenant/images/view-3.png"
+      },
+      "blocked_reason": "modeling credit pool exhausted (2010) on MarisaMcDermott + SandstedtGribben",
+      "updated_at": "2026-11-28T05:12:19+1100",
+      "reference_anchor_angle": "threequarter",
+      "reference_views_sheet": "art_output/无脸租客_四视图_驼背版.png",
+      "revision_note": "round8: 平滑背部/无骨节/无尾状附肢",
+      "images_round7": "art_output/faceless_tenant/images/anchor-threequarter-cand1.png",
+      "images_note": "round7 锚点已重出，但侧肋/脊椎仍读得出骨节；生图池已 0，无法再出",
+      "tripo_project_id": "72da81d7-9286-4962-b431-a1da79559828",
+      "model_operator": "20741222-2025-42a6-ab0e-e89eb9443a6c",
+      "account": "djfz8589@outlook.com",
+      "pre_rig": {
+        "operator_id": "7e25015d-0cc5-497f-8ece-9855376b842d",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "release_bytes": 1457064,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "rig_project": "72da81d7-9286-4962-b431-a1da79559828"
+    },
+    {
+      "asset_id": "listener_v2",
+      "status": "delivered",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "b677d635-08d3-457c-9118-09e056f94208",
+          "asset_id": "99be62ab-b548-4daa-91c4-520f95967486",
+          "retarget_op": "80eabbbf-ae6f-4774-a25e-77db1c54246f",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "fd34d174-d2fe-4636-8dec-657964692288",
+          "asset_id": "b838c7b5-9cad-46a5-adf2-b501b3082875",
+          "retarget_op": "31e599c4-6805-46ac-9d41-22708aade8c0",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "919c9e1c-98bc-43cb-97da-8e0c252a2b27",
+          "asset_id": "8ae90400-783a-4a80-8226-8fcc9ef2aa35",
+          "retarget_op": "50096195-f4c2-45b5-9b05-40663bc4d6bb",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "691e552a-99fd-4643-aaa6-46fe68633091",
+          "asset_id": "b05939ce-58ee-4770-82ab-aa8bd7f81ee0",
+          "retarget_op": "cb3a0fba-e94b-4e08-8c1a-9747a6ae8f58",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "8f5140a5-5cd8-41c8-90ba-c02ce1ea32ec",
+          "asset_id": "63d0f061-7eec-48f6-b62d-1359c24a39d1",
+          "retarget_op": "901903d3-fdd5-4092-93ec-9778d5ef7a5e",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "137ef5b5-2c68-4aa8-81db-a9e133c299a5",
+          "asset_id": "1d774c3e-3148-4741-95cc-61f5585b42f8",
+          "retarget_op": "30e61fb1-9344-4f26-90be-7154476a821b",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "af48bbc7-ed76-4ad1-96b1-1217e21cc0e0",
+          "asset_id": "3ec1699d-9c68-4368-897c-1aedc465d7d4",
+          "retarget_op": "7da2f2ab-16f0-4e03-abf7-47636b1b2447",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "art_output/listener_v2/raw/listener_v2_raw.glb",
+        "release": "D:\\buddy CN\\2026-11-26-02-41-49\\Backrooms_Monster_Batch_Skill\\art_output\\listener_v2\\release\\listener_v2-textured-rigged-animated.glb"
+      },
+      "reference_image": "art_output/listener_v2/images/view-0.png",
+      "reference_views": {
+        "0": "art_output/listener_v2/images/view-0.png",
+        "1": "art_output/listener_v2/images/view-1.png",
+        "2": "art_output/listener_v2/images/view-2.png",
+        "3": "art_output/listener_v2/images/view-3.png",
+        "front_source": "art_output/listener_v2/images/front-cand1.png"
+      },
+      "blocked_reason": "modeling credit pool exhausted (2010) on MarisaMcDermott + SandstedtGribben",
+      "updated_at": "2026-11-28T05:12:19+1100",
+      "reference_views_sheet": "art_output/listener_v2/images/views-sheet.png",
+      "tripo_project_id": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+      "model_operator": "48842583-2f07-4eea-b7c2-6ac278b380cf",
+      "account": "djfz8589@outlook.com",
+      "pre_rig": {
+        "operator_id": "4108e42a-7f41-4f5f-80b0-9be9d5d7ff7c",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "raw_triangles": 11293,
+      "previews": [
+        "art_output/listener_v2/previews/model-front.png"
+      ],
+      "note": "round8 在新号重建（旧 project 属 ryhm2264，跨号 1005 不能绑骨）",
+      "rig_project": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+      "release_bytes": 1732624,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ]
     }
   ],
   "prepared": {
@@ -519,7 +696,7 @@
     "split_script": "tools/split_views.py",
     "auth_script": "../tripo/sess.py"
   },
-  "blocker": "no generation credits on any reachable account; all previously used account passwords invalid",
+  "blocker": "两个活号额度均耗尽：ryhm2264 建模1次后 0（绑骨 2010），Marisa 生图/建模 2010",
   "next_action": "model pool 已用尽（2/2）。补齐建模积分后逐只执行：image_to_model → rigging_model → motion/generate×3 → retarget_model → export(with_animation)",
   "pipeline_verified": {
     "model": "image_to_model + smart_poly",

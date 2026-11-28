@@ -1,0 +1,58 @@
+{
+  "_comment": "Template for a game's asset spec. Copy next to art_output/ and edit. Every value here is per-project: do NOT reuse another game's numbers.",
+  "batch": "mygame-monsters-2026-01",
+  "units": "meters",
+  "jobs": [
+    {
+      "asset_id": "example_brute",
+      "display_name": "Example Brute",
+      "nights": ["level2"],
+      "spec": {
+        "height_m": 2.2,
+        "triangle_limit": 8000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "model_prompt": "Heavy humanoid with broad shoulders and thick forearms, matte slate-gray hide with pale chitin plates across the back, short blunt horns. Neutral front-facing A-pose, arms held away from the torso, exactly two arms and two legs, non-gory textured game mesh.",
+      "motions": {
+        "idle": {
+          "priority": "P0",
+          "play": "loop",
+          "duration_seconds": 4,
+          "prompt": "Stand with heavy slow breathing, shoulders rising and falling, small weight shifts. In-place animation; no root translation or accumulated root yaw; same rig; no props or camera motion. Seamless loop, return to starting pose."
+        },
+        "walk": {
+          "priority": "P0",
+          "play": "loop",
+          "duration_seconds": 2,
+          "prompt": "Heavy alternating steps with a slight side-to-side sway. In-place animation; no root translation or accumulated root yaw; seamless loop."
+        },
+        "run": {
+          "priority": "P0",
+          "play": "loop",
+          "duration_seconds": 1,
+          "prompt": "Fast heavy charging strides with forward lean. In-place animation; no root translation; seamless loop."
+        },
+        "alert": {
+          "priority": "P1",
+          "play": "once_hold",
+          "duration_seconds": 1,
+          "prompt": "Snap the torso upright, snap the head toward a sound, then hold. In-place animation; no root translation."
+        }
+      }
+    },
+    {
+      "asset_id": "example_prop_crate",
+      "display_name": "Wooden Crate",
+      "spec": {
+        "height_m": 0.8,
+        "triangle_limit": 2000,
+        "texture_size": 512,
+        "rig": "none"
+      },
+      "model_prompt": "Simple weathered wooden shipping crate with iron corner brackets. Static object, no pose, no limbs.",
+      "motions": {}
+    }
+  ]
+}

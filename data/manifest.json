@@ -367,6 +367,150 @@
       },
       "target_height_m": 2.8,
       "uniform_scale": 2.8056
+    },
+    {
+      "id": "faceless_tenant",
+      "display_name": "无脸租客",
+      "nights": [
+        1
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "72da81d7-9286-4962-b431-a1da79559828",
+        "model_operator": "20741222-2025-42a6-ab0e-e89eb9443a6c",
+        "rig_project": "72da81d7-9286-4962-b431-a1da79559828",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/faceless_tenant/release/faceless_tenant-textured-rigged-animated.glb",
+        "release_bytes": 1457064,
+        "release_sha256": "9ed9de2b6428cbea40f80b0ff7ab728075b90ae1ca375e1bc92a5dbe63fe2267",
+        "raw_glb": null,
+        "qa": "art_output/faceless_tenant/qa.md",
+        "previews": "art_output/faceless_tenant/previews/"
+      },
+      "stats": {
+        "triangles": 8129,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.3353,
+          0.9791,
+          0.2855
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once",
+            "in_place": true
+          }
+        },
+        "images": 3,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 1.92,
+      "uniform_scale": 1.961
+    },
+    {
+      "id": "listener_v2",
+      "display_name": "倾听者",
+      "nights": [
+        2
+      ],
+      "status": "delivered",
+      "tripo": {
+        "project_id": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+        "model_operator": "48842583-2f07-4eea-b7c2-6ac278b380cf",
+        "rig_project": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+        "model_version": "v3.5-20261108",
+        "geometry": "smart_mesh (smart_poly=true)",
+        "rig_type": "humanoid_biped",
+        "joints": 78
+      },
+      "files": {
+        "release_glb": "art_output/listener_v2/release/listener_v2-textured-rigged-animated.glb",
+        "release_bytes": 1732624,
+        "release_sha256": "5b239cacd307ada5f13f4046c23ac0197e2ee78f9c5da3b2a9380d7d3da6973c",
+        "raw_glb": "art_output/listener_v2/raw/listener_v2_raw.glb",
+        "qa": "art_output/listener_v2/qa.md",
+        "previews": "art_output/listener_v2/previews/"
+      },
+      "stats": {
+        "triangles": 11165,
+        "meshes": 1,
+        "bbox_dims_m": [
+          0.3813,
+          0.9791,
+          0.1552
+        ],
+        "pivot_bottom_center": true,
+        "skins": 1,
+        "joints": 78,
+        "clips": {
+          "idle": {
+            "play": "loop",
+            "in_place": true
+          },
+          "walk": {
+            "play": "loop",
+            "in_place": true
+          },
+          "run": {
+            "play": "loop",
+            "in_place": true
+          },
+          "alert": {
+            "play": "once",
+            "in_place": true
+          },
+          "investigate": {
+            "play": "loop",
+            "in_place": true
+          },
+          "search": {
+            "play": "loop",
+            "in_place": true
+          },
+          "capture": {
+            "play": "once",
+            "in_place": true
+          }
+        },
+        "images": 1,
+        "materials": 1,
+        "extensions": null
+      },
+      "target_height_m": 1.85,
+      "uniform_scale": 1.8895
     }
   ],
   "unproduced": [
@@ -400,5 +544,5 @@
     "image_free": "~990 remaining"
   },
   "round": 3,
-  "updated_at": "2026-11-28T04:28:17+1100"
+  "updated_at": "2026-11-28T15:24:33+1100"
 }

@@ -519,6 +519,139 @@
         }
       },
       "model_prompt_old": "Massive asymmetrical humanoid construct made of broken ivory mannequin shells, aged yellow wallpaper fragments, rusty mechanical joints and thick black cables. Broad heavy torso, two primary arms and two legs, rigid mannequin fragments anchored to the back, no additional animated limbs or floating parts. Neutral riggable stance, non-gory, strong silhouette, game-ready textured mesh."
+    },
+    {
+      "asset_id": "faceless_tenant",
+      "display_name": "无脸租客",
+      "order": 6,
+      "nights": [
+        1
+      ],
+      "spec": {
+        "height_m": 1.92,
+        "triangle_limit": 8000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Head must be a completely smooth oval: no eyes, no nose, no mouth, no ears.",
+        "Arms must reach below the knees; verify in the raw render before rigging."
+      ],
+      "design_prompt": "A terrifying faceless humanoid entity from the Backrooms known as the Long-Limbed Tenant. Extremely tall and emaciated, standing on both straight legs. The back is hunched: the upper spine rounds forward about 40 degrees, so the shoulders roll forward and sit slightly above and in front of the chest, the neck continues the forward lean, and the smooth featureless head hangs forward and down, chin toward the chest. The torso stays upright and vertical overall, the hips directly above the feet, the weight on both legs: this is a standing creature with a hunched upper back, not a body folded over. One ordinary human back, smooth and continuous from neck to hips, no visible vertebrae, no knobs, no backbone ridge, no individual ribs, no rib striations, no exposed bone anywhere; thinness reads only through soft rounded planes. It has no tail, no tube, no horn, no tendril, no appendage of any kind growing out of its back. Very long arms hang down and reach below the knees, oversized hands with long thin fingers hanging beside the shins, exactly two hands and two feet. Long legs, knees very slightly bent. A completely smooth featureless oval head with no eyes, no mouth, no nose and no ears. Aged mustard-gray skin like peeling vintage wallpaper, faint floral pattern, fine hairline cracks, damp stains, matte plaster-like surface. Uncanny liminal horror, realistic organic proportions, non-gory, unmistakable silhouette. Exactly two arms and two legs, separated limbs, rig-friendly A-pose compatible anatomy, clean game-ready geometry, no clothing, no accessories.",
+      "model_prompt": "Very tall emaciated faceless humanoid standing upright on straight legs with a hunched upper back: the upper spine rounds forward about 40 degrees, shoulders rolled forward and slightly above the chest, neck leaning forward, smooth featureless egg-shaped head hanging forward with the chin toward the chest, torso vertical with hips above the feet, one ordinary smooth human back with no visible vertebrae, no ribs showing and no exposed bones, no tail and no appendage anywhere, extremely long arms reaching below the knees, oversized smooth hands with long fingers, long thin legs with slightly bent knees, aged mustard-gray cracked dusty skin, matte chalky surface, standing neutral pose with arms hanging at the sides, riggable humanoid mesh, exactly two arms and two legs, no clothing.",
+      "motions": {
+        "idle": {
+          "prompt": "Stand still with a hunched posture, subtle breathing.",
+          "target_seconds": 4,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "walk": {
+          "prompt": "Slow, awkward walk with long, swinging arms.",
+          "target_seconds": 4,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "alert": {
+          "prompt": "Suddenly stop and raise the head, turning toward the sound.",
+          "target_seconds": 3,
+          "priority": "P0",
+          "play": "once"
+        },
+        "run": {
+          "prompt": "Fast, aggressive sprint with a forward-leaning body.",
+          "target_seconds": 3,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "investigate": {
+          "prompt": "Lean forward and slowly approach, looking down.",
+          "target_seconds": 5,
+          "priority": "P1",
+          "play": "loop"
+        },
+        "search": {
+          "prompt": "Turn the head and upper body left and right, scanning.",
+          "target_seconds": 5,
+          "priority": "P1",
+          "play": "loop"
+        },
+        "capture": {
+          "prompt": "Crouch down and grab forward with both hands.",
+          "target_seconds": 3,
+          "priority": "P1",
+          "play": "once"
+        }
+      },
+      "design_prompt_old": "A terrifying faceless humanoid entity from the Backrooms known as the Long-Limbed Tenant. Extremely tall and emaciated, but the defining feature is a severely hunched back: the upper spine bows forward into a deep C curve so the shoulders sit high above the chest, the neck thrusts forward at a broken angle, and the smooth featureless head hangs well in front of the collarbones, chin toward the sternum. The spine forms one smooth rounded ridge under the skin with no bony spikes or fins, shoulder blades pushed out and rolled forward, ribcage visible and collapsed, spine ridge readable through the skin. Elongated arms hang forward and reach below the knees, oversized hands with long thin fingers dangling in front of the shins, exactly two hands and two feet. Unusually long legs, slightly bent knees, weight tipped forward as if about to step. A completely smooth featureless oval head with no eyes, no mouth, no nose and no ears. Aged mustard-gray skin resembling peeling vintage wallpaper, faint floral pattern, fine cracks, damp stains, matte plaster-like surface. Uncanny liminal horror, realistic organic proportions with supernatural exaggeration, non-gory, unnatural off-balance stance, unmistakable silhouette. Exactly two arms and two legs, clearly separated limbs, rig-friendly anatomy, clean game-ready geometry, no accessories, no clothing, no floating parts.",
+      "neg_extra": "Negative constraints, must all be absent: no tail, no tube, no tentacle, no horn, nothing growing out of the back, no exposed ribs, no rib striations, no visible backbone, no vertebra knobs, no bony ridge, no spikes, no skeleton showing through the skin, no folding over at the waist, no bending 90 degrees, no lying pose, no gore, no extra hands or arms.",
+      "revision_note": "round9: 驼背收到 40°，躯干直立（round8 的 90° 折叠导致重定向后模型横躺）"
+    },
+    {
+      "asset_id": "listener_v2",
+      "display_name": "倾听者",
+      "order": 7,
+      "nights": [
+        2
+      ],
+      "spec": {
+        "height_m": 1.85,
+        "triangle_limit": 8000,
+        "texture_size": 1024,
+        "rig": "humanoid_biped",
+        "skeleton_preset": "mixamo"
+      },
+      "precheck": [
+        "Ears are asymmetric: left ear much larger than right. Do not mirror.",
+        "No eyes. Face is smooth with a single thin closed mouth slit."
+      ],
+      "design_prompt": "A Backrooms horror creature called The Listener. A slim humanoid monster, 1.85 m tall, pale grayish flesh tone, sunken chest, narrow waist, long thin arms, long legs. No visible eyes, the face is smooth with only a tiny closed mouth slit. Its main feature is a pair of oversized asymmetrical ears: the left ear is extremely large and wide with thin membrane-like folds, the right ear is smaller but still enlarged. Tense alert posture, slightly hunched, elongated fingers. Clean humanoid structure, non-gory, realistic horror design, unmistakable ears-first silhouette. Exactly two arms and two legs, separated limbs, no extra appendages, no clothing, no accessories, no floating parts, neutral symmetrical A-pose, riggable anatomy, game-ready clean topology.",
+      "model_prompt": "Blind pale-gray humanoid with a pair of oversized asymmetrical ears, the left ear far larger and wider with thin membrane folds, the right ear smaller, smooth eyeless face with one tiny closed mouth slit, sunken chest, narrow waist, long thin arms, long legs, slightly hunched alert posture, elongated fingers, exactly two arms and two legs, neutral A-pose, riggable humanoid mesh, no clothing.",
+      "motions": {
+        "idle": {
+          "prompt": "Stand tense and still, slightly leaning forward, subtle breathing, tiny ear-adjusting motion, as if listening carefully.",
+          "target_seconds": 4,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "walk": {
+          "prompt": "Walk slowly and cautiously, head slightly turning, shoulders tense, as if tracking distant sounds.",
+          "target_seconds": 4,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "alert": {
+          "prompt": "Suddenly stop, lift the head, tense the shoulders, and sharply turn toward a sound source.",
+          "target_seconds": 3,
+          "priority": "P0",
+          "play": "once"
+        },
+        "run": {
+          "prompt": "Sprint forward aggressively with a low center of gravity, body leaning forward, arms swinging back, as if chasing prey by sound.",
+          "target_seconds": 3,
+          "priority": "P0",
+          "play": "loop"
+        },
+        "investigate": {
+          "prompt": "Move forward carefully, bending slightly, head tilted, listening while approaching the suspicious location.",
+          "target_seconds": 5,
+          "priority": "P1",
+          "play": "loop"
+        },
+        "search": {
+          "prompt": "Slowly rotate the head and upper body left and right, scanning the area by sound, making small listening pauses.",
+          "target_seconds": 5,
+          "priority": "P1",
+          "play": "loop"
+        },
+        "capture": {
+          "prompt": "Lunge forward suddenly and reach with both hands to grab the target, quick and precise.",
+          "target_seconds": 3,
+          "priority": "P1",
+          "play": "once"
+        }
+      }
     }
   ]
 }

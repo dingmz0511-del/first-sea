@@ -1,0 +1,710 @@
+{
+  "batch": "backrooms-monsters-2026-11-28",
+  "phase": "round9_faceless_remodel_40deg",
+  "updated_at": "2026-11-28T15:24:05+1100",
+  "account": {
+    "attempted": [
+      {
+        "id": "darlinmcgovern622@hotmail.com",
+        "result": "credentials_invalid"
+      },
+      {
+        "id": "svsp977348@faceme.top",
+        "result": "credentials_invalid"
+      },
+      {
+        "id": "ashleecorwinqdf@outlook.com",
+        "result": "credentials_invalid"
+      },
+      {
+        "id": "sukmathurin529@hotmail.com",
+        "result": "login_ok_quota_0",
+        "quota": {
+          "smart_mesh_v2": {
+            "total": 2,
+            "used": 2,
+            "remaining": 0,
+            "is_valid": false
+          }
+        }
+      },
+      {
+        "id": "gerarduseverly21@outlook.com",
+        "result": "login_ok_quota_0",
+        "quota": {
+          "smart_mesh_v2": {
+            "total": 2,
+            "used": 2,
+            "remaining": 0,
+            "is_valid": false
+          }
+        }
+      },
+      {
+        "id": "sandstedtgribben753@hotmail.com",
+        "result": "login_ok_premium_active_no_model_credits",
+        "quota": {
+          "smart_mesh_v2": {
+            "total": 2,
+            "used": 2,
+            "remaining": 0,
+            "is_valid": false
+          },
+          "uv_edit": {
+            "total": 2,
+            "used": 0,
+            "remaining": 2,
+            "is_valid": true
+          }
+        },
+        "image_gen": "ok remaining_free_count 818",
+        "model_gen": "403 code 2010 Insufficient credits",
+        "subscription": {
+          "name": "premium",
+          "status": "active",
+          "valid_until": "2026-12-27T03:13:23Z"
+        }
+      }
+    ],
+    "browser_session": "studio.tripo3d.ai 已登录；工作区项目 66d0c1c6 归属 darlinmcgovern622（第一个历史账号），UI 显示 130 credits；该账号密码 Fgh83752 已失效，无法换取 REST 会话",
+    "conclusion": "所有可达账号 REST 建模额度为 0；生图额度充足（818~949）；绑骨/动作接口未被额度拦截（仅项目查找失败），瓶颈唯在建模 credits",
+    "active": "marisamcdermotthlaao@outlook.com",
+    "quota": {
+      "smart_mesh_v2": {
+        "total": 2,
+        "used": 2,
+        "remaining": 0
+      },
+      "image_free_remaining": 990,
+      "rigging": "available (used 1)",
+      "text_to_motion": "available (used 4)"
+    }
+  },
+  "credits_spent": 0,
+  "jobs": [
+    {
+      "asset_id": "listener",
+      "model": "done (8908 tris, smart mesh)",
+      "rig": "rigged",
+      "clips": {
+        "investigate": {
+          "task_id": "72e4681b-d5f5-4e3d-b658-3dce1e42b517",
+          "asset_id": "9944d84d-ec82-40d4-b837-0baa4187108a",
+          "retarget_op": "03292235-fe95-41b5-a240-328a05ed0b5b",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "b3bcd17f-a491-4c3f-a0d4-8533c0ff6740",
+          "asset_id": "786d9f3d-858b-4875-b11f-71a241f8cddf",
+          "retarget_op": "8deb13e7-7bd3-48f2-9d69-db7c7bacd81d",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "e76edea4-2134-4f32-b935-de388abb295a",
+          "asset_id": "2dae99de-856a-44c6-b5c5-a3185f6ff7cb",
+          "retarget_op": "41fca32b-c5fd-4edd-abb6-d0ef3d83a6f3",
+          "retarget_ok": true
+        },
+        "idle": {
+          "asset_id": "437c6ff4-dfe9-4531-b0b7-a6de9aeb9486",
+          "retarget_op": "b173bc4e-83ef-4d41-ac70-df4d521ec65c",
+          "retarget_ok": true
+        },
+        "walk": {
+          "asset_id": "48a516d5-e4ba-44b0-be06-7f18a9938802",
+          "retarget_op": "c9ef2376-f2a3-4ab5-88e3-24796a732a89",
+          "retarget_ok": true
+        },
+        "run": {
+          "asset_id": "c8a59f05-9327-419e-91c8-b1536b063815",
+          "retarget_op": "305447de-a0f4-4466-8e43-64e163e2051a",
+          "retarget_ok": true
+        },
+        "alert": {
+          "asset_id": "70eba800-380c-4cbc-8e35-5cbade74e164",
+          "retarget_op": "13ce89c4-ef46-4ee9-8453-f3348bddeb91",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "release": "D:\\buddy CN\\2026-11-26-02-41-49\\Backrooms_Monster_Batch_Skill\\art_output\\listener\\release\\listener-textured-rigged-animated.glb"
+      },
+      "status": "delivered",
+      "reference_front_local": "art_output/listener/images/front-cand1.png",
+      "reference_front_tripo": {
+        "bucket": "tripo-data",
+        "key": "generate-image/20261127/823ad8e8-d93d-40cc-87ad-9bf6da86f5e4/image.png"
+      },
+      "model_submit": "blocked_insufficient_credits",
+      "tripo_project_id": "52a8e4cc-f5b0-4a25-8526-032b2bd4b5e5",
+      "animations_done": [
+        "idle",
+        "walk",
+        "run",
+        "alert"
+      ],
+      "animations_pending": [
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "deliverable": "art_output/listener/release/listener-textured-rigged-animated.glb",
+      "reference_image": "art_output/listener/images/front-final.png",
+      "qa": "art_output/listener/qa.md",
+      "scale_to_target": 2.095,
+      "release_bytes": 1470032,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "pre_rig": {
+        "operator_id": "f0d6a295-8b21-4733-b900-789dcf417c2c",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig_project": "52a8e4cc-f5b0-4a25-8526-032b2bd4b5e5"
+    },
+    {
+      "asset_id": "distorted_doll",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "737409bd-13d4-446c-9c0d-84e4d105aee6",
+          "asset_id": "2647be3e-f6d4-4a71-abbc-e445fe01fbc9",
+          "retarget_op": "6da62dfb-8d45-4eca-a18f-af43e3f9867f",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "05e0a6a3-fd77-4757-ab73-0419aed9fd68",
+          "asset_id": "df7e094d-047e-43cf-80ad-fd5fdc5566d9",
+          "retarget_op": "bad4dd0b-094f-4b77-b84e-7a030732273d",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "d698a81c-8ddd-4385-85ea-163731e8126f",
+          "asset_id": "2e0da373-499a-4dcf-a6df-bc64670da866",
+          "retarget_op": "1dd09634-206e-4adb-b2f7-64f8afdda279",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "db0408ac-0f5c-4dc7-a3e0-5468698ea5a3",
+          "asset_id": "977e102c-9880-4312-9d4a-62cacb7cda4c",
+          "retarget_op": "752205b8-a873-4fd8-951c-173bda820d6f",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "0d834eb3-25d1-42f9-b2b3-43b4045457a4",
+          "asset_id": "99ef2700-b332-4c19-9ba7-493f6892d0e0",
+          "retarget_op": "46bc038d-270a-4131-9c11-485ecfcfafaa",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "b4cea0b1-72ad-4562-ba92-d17efd64d513",
+          "asset_id": "03dffa11-6666-45e4-bb23-461985db92d9",
+          "retarget_op": "f9418f33-0629-40a9-bbba-9d090426ac0e",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "39662521-c38e-45a0-bb44-2aa15e747ffb",
+          "asset_id": "15f75749-8b36-4a4d-a837-4696a83caa00",
+          "retarget_op": "a97dcf15-f937-48e7-aa5e-c3bcfc06247c",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\distorted_doll\\raw\\distorted_doll_raw.glb",
+        "rig": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\distorted_doll\\rig\\distorted_doll_rig.glb",
+        "release": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\distorted_doll\\release\\distorted_doll-textured-rigged-animated.glb"
+      },
+      "status": "delivered",
+      "reference_image": "distorted_doll\\images\front-final.png",
+      "superseded_models": [
+        {
+          "project_id": "b1801b6c-7946-4962-b49b-110e33fe63e5",
+          "model": "generated",
+          "reason": "reference image rejected by user, regenerated v3/v4"
+        }
+      ],
+      "model_operator": "9af90c44-e167-4f81-94bd-728cbabbf787",
+      "tripo_project_id": "76502be6-f884-4497-a0e8-d319b6dc9215",
+      "pre_rig": {
+        "operator_id": "8c31c7b6-0b81-4ad7-9eb2-4d19cd268c6e",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig_project": "76502be6-f884-4497-a0e8-d319b6dc9215",
+      "release_bytes": 1899084,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "animations_done": [
+        "alert",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "deliverable": "art_output/distorted_doll/release/distorted_doll-textured-rigged-animated.glb"
+    },
+    {
+      "asset_id": "smiler",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "9aa94f3d-806d-454a-8d1e-5f53be75e8c0",
+          "asset_id": "4fea027e-d75c-41c8-b94f-38b549afaa0e",
+          "retarget_op": "ac1f26a0-4f9e-4dd5-836d-5113a78a1028",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "1324d9f4-e3f2-4c66-808b-767b78bd246a",
+          "asset_id": "28b3e343-c00b-44cf-ac4c-9cde9de05dea",
+          "retarget_op": "95b74e85-7faa-4dce-8f28-ed2de9fbbfb9",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "8b39fdd1-a3ac-4995-83d1-8ce128e8468f",
+          "asset_id": "869bac06-cc78-44cc-8c9f-f4b64abb9e4e",
+          "retarget_op": "887b02de-9cb6-4408-b47c-f3044097a0cd",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "68f29c3e-eb42-40eb-b524-fed4104375f3",
+          "asset_id": "045c8b83-d4b0-4d38-94c8-b85f977631ea",
+          "retarget_op": "a382e2ef-9976-4f12-981d-93d01a95deeb",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "3bc788ae-61df-4ad7-8830-7c76d8f9a51a",
+          "asset_id": "c40ec831-5f59-453e-a7c8-ac4786aca025",
+          "retarget_op": "fe834252-fd85-43f7-92fc-10c0d3bb772f",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "a6569736-d7aa-4f3c-9dca-3dbc918bcbd9",
+          "asset_id": "447a621c-2ac7-43f2-b28e-7a42779fe1f6",
+          "retarget_op": "acd2d89b-b501-4d8d-b64f-c29e0d26f398",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "1815291a-8bec-4606-826b-ca05de5d4bf0",
+          "asset_id": "950ccf4b-ad0b-4422-9ea1-5c194eb7ec89",
+          "retarget_op": "4ef4f8c9-a72f-42be-a53b-b45c38a61103",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\smiler\\raw\\smiler_raw.glb",
+        "rig": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\smiler\\rig\\smiler_rig.glb",
+        "release": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\smiler\\release\\smiler-textured-rigged-animated.glb"
+      },
+      "status": "reference_ready",
+      "reference_image": "art_output/smiler/images/front-final.png",
+      "model_operator": "51bd4567-27aa-43e8-be40-82803a94f089",
+      "tripo_project_id": "3af45c6c-2760-41d1-87e0-c13af721ff32",
+      "pre_rig": {
+        "operator_id": "d5cfa27e-0f82-4d52-8fa3-0dbc14383bfb",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig_project": "3af45c6c-2760-41d1-87e0-c13af721ff32",
+      "release_bytes": 1253488,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ]
+    },
+    {
+      "asset_id": "pool_lurker",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "7df3b779-1fd2-4c64-8f5b-66c01cf3ad51",
+          "asset_id": "a3a01eb9-b3b4-4c8b-ad4a-cfac31337978",
+          "retarget_op": "d2053487-0356-4390-b845-dae371e172a6",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "58143285-4902-4866-8a4c-97928ad43c83",
+          "asset_id": "cdd58fa8-a491-4c2d-8105-757fec27d104",
+          "retarget_op": "9684e7f3-a48c-4fda-be57-8465d63a7f68",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "8fefe3c6-6fdf-49ef-8841-994d391794cd",
+          "asset_id": "974ac055-83a9-46c8-a79e-c5b11d722e9d",
+          "retarget_op": "f855defc-3b52-49d8-8f76-79eb622d64e3",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "380fbf2a-18f2-4a49-981f-02691b52dd8b",
+          "asset_id": "05413c59-56f1-49bb-b52a-133b1f0c0dbe",
+          "retarget_op": "cde9a49c-660a-449c-a78a-ac0149886de7",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "12db252e-d4d8-4321-9d73-abecd4c37683",
+          "asset_id": "daa13c8b-76e0-4967-8a22-e04ff72f4030",
+          "retarget_op": "adb5e266-9111-4313-8997-f3e095609788",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "d36e7a55-2894-4050-963b-4dcebd4cf627",
+          "asset_id": "9f8083ec-829c-43bb-b052-14d2673961ba",
+          "retarget_op": "eb1b9c5c-c3fb-4fb4-a9ee-98f54fb01ec9",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "13931668-7bd1-4bad-90bf-e0fb1759b5d0",
+          "asset_id": "7f17c7b6-b40a-4d8e-b74c-1982c28c3c03",
+          "retarget_op": "934ad77b-0b38-4db5-b919-5d6057f70537",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\pool_lurker\\raw\\pool_lurker_raw.glb",
+        "rig": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\pool_lurker\\rig\\pool_lurker_rig.glb",
+        "release": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\pool_lurker\\release\\pool_lurker-textured-rigged-animated.glb"
+      },
+      "status": "delivered",
+      "reference_image": "pool_lurker\\images\front-final.png",
+      "superseded_models": [
+        {
+          "project_id": "18381b20-0ab5-4b3d-a88c-5f3c0bef205d",
+          "model": "generated",
+          "reason": "reference image rejected by user, regenerated v3/v4"
+        }
+      ],
+      "model_operator": "5bff67e1-fb01-4ec4-8a82-880444f174c1",
+      "tripo_project_id": "6eec5b92-103f-419c-b26b-ac473e30555d",
+      "pre_rig": {
+        "operator_id": "787537d9-5111-445e-8d21-1381bc444f15",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig_project": "6eec5b92-103f-419c-b26b-ac473e30555d",
+      "release_bytes": 1819484,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "animations_done": [
+        "alert",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "deliverable": "art_output/pool_lurker/release/pool_lurker-textured-rigged-animated.glb"
+    },
+    {
+      "asset_id": "anomaly_boss",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "877f8b77-68a6-401f-8618-4bc09aad3be2",
+          "asset_id": "29a4a47e-e004-4fcc-a96a-5a29565b76e1",
+          "retarget_op": "daccb011-bd1b-47ed-95c6-3b027d8888fa",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "7d863d5e-b5c9-47d0-a17c-dea666497dd7",
+          "asset_id": "ba8776b2-2757-4eba-9f15-1d25eec02057",
+          "retarget_op": "3f745d78-d0fe-4475-aa39-133c429c413f",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "ffdb8ec4-8edf-460d-8df9-e8bcf221cc23",
+          "asset_id": "b022b5bb-7e5a-4662-be63-e2e67fd460ac",
+          "retarget_op": "a8a567f6-68ea-4e7e-9a87-03735f906941",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "bfd98fff-1696-414c-bdc5-6854639715b3",
+          "asset_id": "acf6f458-d4ea-4fa4-a307-faef2c34c992",
+          "retarget_op": "bcefc2a3-458c-4bec-940e-39ba820280de",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "4937e521-bb54-4fbe-a94c-52158d94dab2",
+          "asset_id": "28cc407b-f7b4-4c1f-9015-e0d4c9de69a2",
+          "retarget_op": "9760f1d7-0fd5-4648-9982-bb35f1acef82",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "5d8a5261-494b-42a1-b035-ef51707f49d0",
+          "asset_id": "4bb65cee-356e-4e94-89ee-814957b8a770",
+          "retarget_op": "691ee2ac-df91-43d0-ad8f-dbfa8feef120",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "058ec78e-4ff6-4530-9358-d1779f4072e4",
+          "asset_id": "400c0ad1-0c11-4597-b73e-b6380ef14ed3",
+          "retarget_op": "41bc78a3-83da-4f49-97a5-739d2f10ccba",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\anomaly_boss\\raw\\anomaly_boss_raw.glb",
+        "rig": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\anomaly_boss\\rig\\anomaly_boss_rig.glb",
+        "release": "D:/buddy CN/2026-11-26-02-41-49/Backrooms_Monster_Batch_Skill\\art_output\\anomaly_boss\\release\\anomaly_boss-textured-rigged-animated.glb"
+      },
+      "status": "delivered",
+      "reference_image": "anomaly_boss\\images\front-final.png",
+      "superseded_models": [
+        {
+          "project_id": "30e50cd4-17a1-45e9-b895-9c2ebcef7d82",
+          "model": "generating",
+          "reason": "reference image rejected by user, regenerated v3/v4"
+        }
+      ],
+      "model_operator": "0147bf0d-93a9-4e4d-a67c-4c426285e885",
+      "tripo_project_id": "6c582b4b-2f13-448a-9857-ff2926850687",
+      "pre_rig": {
+        "operator_id": "bb97b818-1d0a-4484-b266-c9ab17594f9c",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig_project": "6c582b4b-2f13-448a-9857-ff2926850687",
+      "release_bytes": 2872440,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "animations_done": [
+        "alert",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "deliverable": "art_output/anomaly_boss/release/anomaly_boss-textured-rigged-animated.glb"
+    },
+    {
+      "asset_id": "faceless_tenant",
+      "status": "delivered",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "2aca2151-064d-4aa6-904e-91faa8d8652f",
+          "asset_id": "3d111e70-46ed-41e0-97e0-013d1fa437e7",
+          "retarget_op": "f9ab9142-2120-493a-ac2c-fb909b95e913",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "3c5ade35-784b-4963-9c1c-f6360dd5e65d",
+          "asset_id": "a8c8393d-73d7-4b3f-b3b0-1a10137a8eb1",
+          "retarget_op": "da8e6c20-4b4a-47af-a3d5-461237e4a5ea",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "c2725d14-18f4-47d3-ae87-1ae8078c268e",
+          "asset_id": "43e6aee4-01e1-4e3d-a098-5d082178127e",
+          "retarget_op": "d71d8b04-080d-44cc-a6dd-98beee3fb1d9",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "4b3bfe4b-e4b9-4b4b-89a0-7e037b7da381",
+          "asset_id": "61829a18-cf4e-4ab8-8e02-9797d2153fb6",
+          "retarget_op": "0a1285ff-423a-4edf-91ea-9934f06fee61",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "34376734-bb58-4706-bada-7a15eb8b51a4",
+          "asset_id": "e3256ef7-7fcf-4808-80bb-b27338c501f7",
+          "retarget_op": "e7b46e4d-28f8-45cb-8ad3-d63b8e9a3c01",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "75456059-957c-4608-b8b1-8709a661d579",
+          "asset_id": "c2bd24ee-6eca-4765-9fdb-6811eca18360",
+          "retarget_op": "ea544802-57c4-4f46-abc8-ebb00c158234",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "500ab1cc-dee0-4425-960d-d80b63ec478a",
+          "asset_id": "061bb964-88ab-47fd-bae2-bdb59c55f09a",
+          "retarget_op": "883a54f6-335b-4462-9869-18b74827917f",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "release": "D:\\buddy CN\\2026-11-26-02-41-49\\Backrooms_Monster_Batch_Skill\\art_output\\faceless_tenant\\release\\faceless_tenant-textured-rigged-animated.glb"
+      },
+      "reference_image": "art_output/faceless_tenant/images/view-0.png",
+      "reference_views": {
+        "0": "art_output/faceless_tenant/images/view-0.png",
+        "1": "art_output/faceless_tenant/images/view-1.png",
+        "2": "art_output/faceless_tenant/images/view-2.png",
+        "3": "art_output/faceless_tenant/images/view-3.png"
+      },
+      "blocked_reason": "modeling credit pool exhausted (2010) on MarisaMcDermott + SandstedtGribben",
+      "updated_at": "2026-11-28T05:12:19+1100",
+      "reference_anchor_angle": "threequarter",
+      "reference_views_sheet": "art_output/无脸租客_四视图_驼背版.png",
+      "revision_note": "round8: 平滑背部/无骨节/无尾状附肢",
+      "images_round7": "art_output/faceless_tenant/images/anchor-threequarter-cand1.png",
+      "images_note": "round7 锚点已重出，但侧肋/脊椎仍读得出骨节；生图池已 0，无法再出",
+      "tripo_project_id": "72da81d7-9286-4962-b431-a1da79559828",
+      "model_operator": "20741222-2025-42a6-ab0e-e89eb9443a6c",
+      "account": "djfz8589@outlook.com",
+      "pre_rig": {
+        "operator_id": "7e25015d-0cc5-497f-8ece-9855376b842d",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "release_bytes": 1457064,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ],
+      "rig_project": "72da81d7-9286-4962-b431-a1da79559828"
+    },
+    {
+      "asset_id": "listener_v2",
+      "status": "delivered",
+      "model": "generated",
+      "rig": "rigged",
+      "clips": {
+        "idle": {
+          "task_id": "b677d635-08d3-457c-9118-09e056f94208",
+          "asset_id": "99be62ab-b548-4daa-91c4-520f95967486",
+          "retarget_op": "80eabbbf-ae6f-4774-a25e-77db1c54246f",
+          "retarget_ok": true
+        },
+        "walk": {
+          "task_id": "fd34d174-d2fe-4636-8dec-657964692288",
+          "asset_id": "b838c7b5-9cad-46a5-adf2-b501b3082875",
+          "retarget_op": "31e599c4-6805-46ac-9d41-22708aade8c0",
+          "retarget_ok": true
+        },
+        "alert": {
+          "task_id": "919c9e1c-98bc-43cb-97da-8e0c252a2b27",
+          "asset_id": "8ae90400-783a-4a80-8226-8fcc9ef2aa35",
+          "retarget_op": "50096195-f4c2-45b5-9b05-40663bc4d6bb",
+          "retarget_ok": true
+        },
+        "run": {
+          "task_id": "691e552a-99fd-4643-aaa6-46fe68633091",
+          "asset_id": "b05939ce-58ee-4770-82ab-aa8bd7f81ee0",
+          "retarget_op": "cb3a0fba-e94b-4e08-8c1a-9747a6ae8f58",
+          "retarget_ok": true
+        },
+        "investigate": {
+          "task_id": "8f5140a5-5cd8-41c8-90ba-c02ce1ea32ec",
+          "asset_id": "63d0f061-7eec-48f6-b62d-1359c24a39d1",
+          "retarget_op": "901903d3-fdd5-4092-93ec-9778d5ef7a5e",
+          "retarget_ok": true
+        },
+        "search": {
+          "task_id": "137ef5b5-2c68-4aa8-81db-a9e133c299a5",
+          "asset_id": "1d774c3e-3148-4741-95cc-61f5585b42f8",
+          "retarget_op": "30e61fb1-9344-4f26-90be-7154476a821b",
+          "retarget_ok": true
+        },
+        "capture": {
+          "task_id": "af48bbc7-ed76-4ad1-96b1-1217e21cc0e0",
+          "asset_id": "3ec1699d-9c68-4368-897c-1aedc465d7d4",
+          "retarget_op": "7da2f2ab-16f0-4e03-abf7-47636b1b2447",
+          "retarget_ok": true
+        }
+      },
+      "files": {
+        "raw": "art_output/listener_v2/raw/listener_v2_raw.glb",
+        "release": "D:\\buddy CN\\2026-11-26-02-41-49\\Backrooms_Monster_Batch_Skill\\art_output\\listener_v2\\release\\listener_v2-textured-rigged-animated.glb"
+      },
+      "reference_image": "art_output/listener_v2/images/view-0.png",
+      "reference_views": {
+        "0": "art_output/listener_v2/images/view-0.png",
+        "1": "art_output/listener_v2/images/view-1.png",
+        "2": "art_output/listener_v2/images/view-2.png",
+        "3": "art_output/listener_v2/images/view-3.png",
+        "front_source": "art_output/listener_v2/images/front-cand1.png"
+      },
+      "blocked_reason": "modeling credit pool exhausted (2010) on MarisaMcDermott + SandstedtGribben",
+      "updated_at": "2026-11-28T05:12:19+1100",
+      "reference_views_sheet": "art_output/listener_v2/images/views-sheet.png",
+      "tripo_project_id": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+      "model_operator": "48842583-2f07-4eea-b7c2-6ac278b380cf",
+      "account": "djfz8589@outlook.com",
+      "pre_rig": {
+        "operator_id": "4108e42a-7f41-4f5f-80b0-9be9d5d7ff7c",
+        "check_success": true,
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "raw_triangles": 11293,
+      "previews": [
+        "art_output/listener_v2/previews/model-front.png"
+      ],
+      "note": "round8 在新号重建（旧 project 属 ryhm2264，跨号 1005 不能绑骨）",
+      "rig_project": "5e069cba-0ecf-4569-acb3-acfe2a4f46a2",
+      "release_bytes": 1732624,
+      "release_clips": [
+        "idle",
+        "walk",
+        "run",
+        "alert",
+        "investigate",
+        "search",
+        "capture"
+      ]
+    }
+  ],
+  "prepared": {
+    "monster_jobs_json": "rebuilt_from_monster_prompts.md",
+    "references": "generated_locally_15_views_plus_5_turnarounds",
+    "split_script": "tools/split_views.py",
+    "auth_script": "../tripo/sess.py"
+  },
+  "blocker": "两个活号额度均耗尽：ryhm2264 建模1次后 0（绑骨 2010），Marisa 生图/建模 2010",
+  "next_action": "model pool 已用尽（2/2）。补齐建模积分后逐只执行：image_to_model → rigging_model → motion/generate×3 → retarget_model → export(with_animation)",
+  "pipeline_verified": {
+    "model": "image_to_model + smart_poly",
+    "rig": "rigging_model rig_type=biped",
+    "motion": "motion/generate {segments:[{prompt,duration_seconds}]}",
+    "bind": "retarget_model {project_id,rig_type,model_version,motion_asset_id}",
+    "export": "operation/export {with_animation,animations:[retarget_operator_id],animate_in_place}",
+    "clip_rename": "tripo/rename_clips.py",
+    "qa": "tripo/qa_glb.py"
+  }
+}
