@@ -192,3 +192,46 @@ python scripts/imagegen.py multiview --asset faceless_tenant
 | 骨刺误加 | 弓背容易触发「脊椎骨刺」的生成习惯 → prompt 写 `one smooth rounded ridge with no bony spikes`，NEG 写 `no dorsal fins, no horns` |
 
 验收标准不是「正不正」，而是**四张里每一张都能看出同一个驼背弧度**。做不到就换角度重出，别进建模。
+
+## 贴图：`texture_model`（不重建模型也能补贴图）
+
+`multiview_to_model` 如果漏了 `texture: true`，导出的 GLB **材质里没有任何贴图**，
+查法是解 GLB 的 JSON chunk：`textures` 与 `images` 都是 0，`pbrMetallicRoughness` 只有 `baseColorFactor`。
+
+不用重建模型，直接补：
+
+```
+POST /v2/studio/operation/texture_model
+{"project_id": pid, "texture_quality": "detailed",
+ "texture_alignment": "original_image",
+ "image": {"bucket","key","image_source":"generate","image_audit_result":"pass"}}
+```
+
+- `texture_quality` 与 `texture_alignment` 都是**必填**，缺一个就 400（错误信息只会说缺哪个字段）。
+- `texture_alignment` 目前只认 `original_image`。
+- `image` 只收**单个对象**，传 4 元数组会 `400 type mismatch for field "image"`。
+- 成功约 50 秒，**不新增项目、不影响骨骼** —— 但**会让该项目所有 retarget 失效**，
+  导出立刻 `1004`。必须清空 `retarget_op` 重新定向（motion asset 还在，不重新生成、不扣费）。
+
+## 姿势：驼背别折到 90°
+
+参考姿势把躯干折成近 90°「鞠躬」时，重建模和绑骨都能过，但**重定向后角色会横躺**
+（bind pose 与动画的脊柱旋转叠加）。表现是 three.js 渲染出来人躺在地上。
+
+判据：**驼背 = 上半身约 40° 前倾、躯干整体仍竖直、髋在脚正上方**。
+写 prompt 时明确 `the torso stays upright and vertical overall, hips directly above the feet`，
+NEG 里加 `no folding over at the waist, no bending 90 degrees, no lying pose`。
+
+## 过审向的「去骨感」写法
+
+恐怖角色要表现消瘦，但游戏过审通常不能有外露骨骼。别写 `spine ridge readable through the skin`、
+`ribcage visible` 这类词 —— 生成模型会照字面把肋骨和脊椎画成独立骨节。改成：
+
+- 正向：`thinness reads only through soft rounded planes and shallow hollows`，
+  `one ordinary smooth human back, continuous from neck to hips`
+- 项目级负向（写在 `monster_jobs.json` 的 `neg_extra`，脚本会自动拼到 prompt 末尾）：
+  `no exposed ribs, no rib striations, no visible backbone, no vertebra knobs, no exposed bone`
+- 弓背 + 平滑容易诱发「背后长出管状附肢/尾巴」，必须显式写
+  `no tail, no tube, no horn, nothing growing out of the back`
+
+`neg_extra` 是项目字段，不进通用 `NEG`，别把某个游戏的过审要求塞给别的项目。
